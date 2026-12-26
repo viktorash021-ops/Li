@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=li
+Comment=Minimal native Linux developer workspace
+Exec=/usr/bin/python3 /home/victor/.local/share/li/li_native.py
+Icon=/home/victor/.local/share/li/li.svg
+Terminal=false
+Categories=Development;IDE;
+StartupNotify=true
